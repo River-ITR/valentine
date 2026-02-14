@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Hari Valentine :)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="https://malasid.github.io/favicon.png">
+
+  <style>
+    body {
+      font-family: italic;
+      background: linear-gradient(to bottom, black, blue, rgb(200, 0, 255), black);
+      text-align: center;
+      padding: 50px;
+      color: white;
+    }
+
+    .extraText {
+      margin-top: 40px;
+      font-size: 22px;
+      color: #ffffff;
+      font-style: italic;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.9;
+    }
+
+    .button {
+      display: block;
+      margin: 10px auto 0 auto;
+      padding: 12px 25px;
+      font-size: 1.1em;
+      border: 2px solid white;
+      border-radius: 25px;
+      background: transparent;
+      color: #ffffff;
+      text-decoration: none;
+      width: 30%;
+      max-width: 300px;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .button:hover {
+      background: blue;
+      color: rgb(200, 0, 255);
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgb(200, 0, 255);
+    }
+
+    .heart {
+      position: fixed;
+      top: -10px;
+      font-size: 24px;
+      color: red;
+      animation: fall 7s linear infinite;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Musik Latar -->
+  <audio autoplay loop>
+    <source src="" type="audio/mp3">
+    Browser kamu tidak mendukung audio.
+  </audio>
+
+  <!-- Isi Surat -->
+  <div class="extraText">
+    <br>
+     "Happy Valentine Sayanggg🥳🥳🥳"<br>
+      (kan boleh manggil "sayang" sama sahabat awokawokawok)<br>
+    Okee, sebetulnya gk boleh dirayain sih dalam islam, xixixi.<br>
+    tapi its okey lahh, sesekali juga...<br>
+    Hufttt, gk kerasa yaa, kalo hari ini valentine, berarti hubungan kita<br>
+    besok udah 1 tahun, xixi<br>
+    berarti besok pak indra juga ultah, hehe<br>
+    Bukan karena hari ini dirayakan,<br>
+    bukan karena dunia sedang merayakan valentine,<br>
+    tapi karena kamu,<br>
+    yang membuat setiap hariku layak dirayakan.<br>
+    Kamu hadir,<br>
+    bukan dengan ketenangan,<br>
+    tapi dengan rasa yang tinggal (enemy to lovers awokawokawok).<br>
+    Dan sejak itu,<br>
+    aku tahu kalau pulang bukan lagi soal tempat,<br>
+    tapi tentang siapa yang menunggu.<br>
+    Aku gak butuh banyak kata,<br>
+    cukup tatapmu yang jujur,<br>
+    tangan kecilmu yang menggenggam,<br>
+    dan hadirmu yang bertahan. (makasih yaww, mau bertahan sama gwej)<br>
+    Di dunia yang terus berubah,<br>
+    aku bersyukur satu hal, yaitu dirimu yang bertahan.<br>
+    dan orang tua yang sehat dan panjang umur<br>
+    Selamat Hari Valentine Adekkk.<br>
+    Semoga hubungan kita lanjut terus<br>
+    mau ngasih doa tapi bukan ultah, awokawokawok.<br>
+    kita awet sampe kita wisuda nnti, klo bisa sampe tua awokawokawok<br>
+    Dan yapp, tetap kamu, selalu kamu, I Always Loving Youu.<br><br><br>
+    from : ZIQRI.<br>                              Sipispis, 13 Feb 2026
+  </div>
+
+  <a href="jam.html" class="button" target="_self">Berapa lama hubungan kita?</a>
+  <a href="trend.html" class="button" target="_self">Nih, ada permainan klo gabut!</a>
+  <a href="valentine.html" class="button" target="_self">Aku Mau Tanya</a>
+
+  <!-- Animasi Hati -->
+  <script>
+    function buatHati() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.textContent = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 7000);
+    }
+    setInterval(buatHati, 300);
+  </script>
+
+</body>
+</html>
